@@ -854,17 +854,17 @@ const WATCHED = {
   ],
   mystery: [
     {
+      img: "https://gbaike-image.cdn.bcebos.com/43a7d933c895d143c82c526f70f082025aaf0727/43a7d933c895d143c82c526f70f082025aaf0727_3_4?x-bce-process=image/format,f_auto",
+      year: "2008",
+      type: "Japanese Movie",
+      title: "Suspect X",
+      category: "Mystery"
+    },
+    {
       img: "https://m.media-amazon.com/images/M/MV5BZDRmZWYwNmItZDkxNy00Nzk5LWE2MmQtZWM2MDI1MzM3YjgzXkEyXkFqcGc@._V1_.jpg",
       year: "2016",
       type: "Japanese Drama",
       title: "Criminologist Himura and Mystery Writer Arisugawa",
-      category: "Mystery"
-    },
-    {
-      img: "https://m.media-amazon.com/images/M/MV5BZmEwZmZlNjQtM2VhYi00YWVlLWJhZjItNTc2ZmM3MjZkZjdiXkEyXkFqcGc@._V1_.jpg",
-      year: "2023",
-      type: "Chinese Drama",
-      title: "Mysterious Lotus Casebook",
       category: "Mystery"
     },
     {
